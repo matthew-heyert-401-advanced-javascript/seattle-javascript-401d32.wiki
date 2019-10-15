@@ -1,0 +1,1 @@
+Submitting to resubmit in the morning. Mean to ask Jacob is due date is actually before midnight, of before class begins the following day as was the case in 201 and 301 formats. 
