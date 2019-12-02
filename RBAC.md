@@ -1,4 +1,4 @@
-# RBAC (role=based access control)
+# RBAC (role-based access control)
 
 * Role-based access control (RBAC) restricts network access based on a person's role within an organization and has become one of the main methods for advanced access control.
 
